@@ -1,0 +1,39 @@
+﻿@model BloodBankSystem.Models.Donor
+<h2>Create Donor</h2>
+<form method="post">
+    <div>
+        <label>Full Name</label><br />
+        <input type="text" name="FullName" />
+        <br />
+        @Html.ValidationMessage("FullName")
+    </div>
+    <br />
+    <div>
+        <label>Blood Group</label><br />
+        <input type="text" name="BloodGroup" />
+        <br />
+        @Html.ValidationMessage("BloodGroup")
+    </div>
+    <br />
+    <div>
+        <label>Contact No</label><br />
+        <input type="text" name="ContactNo" />
+        <br />
+        @Html.ValidationMessage("ContactNo")
+    </div>
+    <br />
+    <div>
+        <label>City</label><br />
+        <input type="text" name="City" />
+        <br />
+        @Html.ValidationMessage("City")
+    </div>
+    <br />
+    <div>
+        <label>Last Donation Date</label><br />
+        <input type="date" name="LastDonationDate" />
+    </div>
+    <br />
+    <input type="submit" value="Create" />
+
+</form>

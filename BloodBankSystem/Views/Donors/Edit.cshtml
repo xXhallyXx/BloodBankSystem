@@ -1,0 +1,39 @@
+﻿@model BloodBankSystem.Models.Donor
+<h2>Edit Donor</h2>
+<form method="post">
+    <input type="hidden" name="DonorId" value="@Model.DonorId" />
+    <div>
+        <label>Full Name</label><br />
+        <input type="text" name="FullName" value="@Model.FullName" />
+        <br />
+        @Html.ValidationMessage("FullName")
+    </div>
+    <br />
+    <div>
+        <label>Blood Group</label><br />
+        <input type="text" name="BloodGroup" value="@Model.BloodGroup" />
+        <br />
+        @Html.ValidationMessage("BloodGroup")
+    </div>
+    <br />
+    <div>
+        <label>Contact No</label><br />
+        <input type="text" name="ContactNo" value="@Model.ContactNo" />
+        <br />
+        @Html.ValidationMessage("ContactNo")
+    </div>
+    <br />
+    <div>
+        <label>City</label><br />
+        <input type="text" name="City" value="@Model.City" />
+        <br />
+        @Html.ValidationMessage("City")
+    </div>
+    <br />
+    <div>
+        <label>Last Donation Date</label><br />
+        <input type="date" name="LastDonationDate" value="@Model.LastDonationDate?.ToString("yyyy-MM-dd")" />
+    </div>
+    <br />
+    <input type="submit" value="Save Changes" />
+</form>

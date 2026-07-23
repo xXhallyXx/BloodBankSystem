@@ -1,0 +1,35 @@
+﻿@model List<BloodBankSystem.Models.Donor>
+<h2>Donor List</h2>
+<a href="/Donors/Create">Create New Donor</a>
+<a href="/Donors/DonationCount">View Donation Count</a>
+<a href="/Donors/TotalVolume">View Total Blood Volume</a>
+<table border="1">
+    <tr>
+        <th>Donor ID</th>
+        <th>Full Name</th>
+        <th>Blood Group</th>
+        <th>Contact No</th>
+        <th>City</th>
+        <th>Last Donation Date</th>
+        <th>Action</th></tr>
+
+    @foreach (var donor in Model)
+    {
+
+        <tr>
+            <td>@donor.DonorId</td>
+            <td>@donor.FullName</td>
+            <td>@donor.BloodGroup</td>
+            <td>@donor.ContactNo</td>
+            <td>@donor.City</td>
+            <td>@donor.LastDonationDate</td>
+            <td>
+
+                <a href="/Donors/Edit/@donor.DonorId">Edit</a>
+                <a href="/Donors/Delete/@donor.DonorId">Delete</a>
+
+
+            </td>
+        </tr>
+    }
+</table>

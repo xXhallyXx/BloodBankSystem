@@ -1,0 +1,18 @@
+﻿@model List<BloodBankSystem.Models.Donor>
+<h2>Donors with Total Number of Donations</h2>
+<table border="1">
+    <tr>
+        <th>Donor ID</th>
+        <th>Full Name</th>
+        <th>Blood Group</th>
+        <th>Total Donations</th>
+    </tr>
+    @foreach (var donor in Model)
+    { <tr>
+            <td>@donor.DonorId</td>
+            <td>@donor.FullName</td>
+            <td>@donor.BloodGroup</td>
+            <td>@donor.Donations.Count</td>
+        </tr>
+    }
+</table>
